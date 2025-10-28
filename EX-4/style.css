@@ -1,0 +1,86 @@
+body {
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+.profile-card {
+    width: 320px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin: 10px 0 5px;
+    font-size: 1.6em;
+}
+
+h4 {
+    margin: 0 0 15px;
+    color: #d1d1d1;
+    font-weight: 400;
+}
+
+.bio {
+    font-size: 0.95em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #eaeaea;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats strong {
+    display: block;
+    font-size: 1.3em;
+}
+
+.stats span {
+    color: #dcdcdc;
+    font-size: 0.85em;
+}
+
+.contact-btn {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #5563DE;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #5563DE;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}

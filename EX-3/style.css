@@ -1,0 +1,30 @@
+.button  {
+    width: 500px;
+    height: 250px;
+    background: linear-gradient(90deg, rgba(0, 183, 255, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    border: 10px solid blue;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 100px;
+}
+button:hover {
+    background: linear-gradient(90deg,rgba(237, 221, 83, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 106, 83, 1) 100%);
+    border: 10px solid lightblue;
+} 
+button {
+    width: 500px;
+    height: 250px;
+    background: linear-gradient(90deg, rgb(224, 38, 144) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    border: 10px solid blue;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 100px;
+}
+button:hover {
+    background: linear-gradient(90deg,rgba(237, 221, 83, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 106, 83, 1) 100%);
+    border: 10px solid lightblue;
+} 

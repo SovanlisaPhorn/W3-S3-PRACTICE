@@ -1,0 +1,39 @@
+body{
+    background-color: #bdc3c7;
+}
+h1{
+    background-color: #9b59b6;
+}
+h1:hover{color: blue;}
+h2{
+    background-color: orange;
+}
+li{
+    background-color: blue;
+}
+p{
+    background-color: yellow;
+    font-size: 25px;
+}
+input{
+    border: 3px solid red;
+}
+.hello{
+    background-color: white;
+}
+#special{
+    border: 2px solid blue;
+}
+#special::first-letter{
+    color: green;
+    font-size: 100px;
+}
+.text{
+    background-color: grey;
+}
+input[type="checkboxes"]{
+    margin-left:50px;
+}
+label{
+    text-transform: uppercase;
+}
